@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" href="../style.css">
+  <meta charset="UTF-8">
+  <title>Phiếu đăng ký tham quan</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color:#f2f2f2;
+    }
+	form {
+      width: 380px;
+      margin: auto;
+      background-color: white;
+      border: 1px solid #ccc;
+      padding: 15px;
+    }
+	h2 {
+      text-align: center;
+      color:#8E2424;
+    }
+  </style>
+</head>
+<body>
+  <form action="camon.html" method="post">
+    <h2>Phiếu đăng ký tham quan</h2>
+	<p>
+      Họ và tên:<br>
+      <input type="text" name="hoten">
+    </p>
+	<p>
+      Mật khẩu tra cứu:<br>
+      <input type="password" name="matkhau">
+    </p>
+	<p>
+      Giới tính:<br>
+      <input type="radio" name="gioitinh" value="Nam"> Nam
+      <input type="radio" name="gioitinh" value="Nữ"> Nữ
+    </p>
+	<p>
+      Dịch vụ kèm theo:<br>
+      <input type="checkbox" name="dichvu" value="Ăn trưa"> Ăn trưa
+      <input type="checkbox" name="dichvu" value="Xe đưa đón"> Xe đưa đón
+    </p>
+	<p>
+      Khu vực tham quan:<br>
+      <select name="diadiem">
+        <option value="Cửa Nam và tháp đồng hồ">Cửa Nam và tháp đồng hồ</option>
+        <option value="Khu ẩm thực">Khu ẩm thực</option>
+        <option value="Khu vải vóc và lưu niệm">Khu vải vóc và lưu niệm</option>
+      </select>
+    </p>
+	<p>
+      Ảnh giấy tờ tùy thân:<br>
+      <input type="file" name="anh">
+    </p>
+	<p>
+      <input type="button" value="Kiểm tra">
+      <input type="submit" value="Gửi thông tin">
+    </p>
+	 <p>
+      <a href="../index.html">Quay lại trang chủ</a>
+    </p>
+  </form>
+</body>
+</html>
